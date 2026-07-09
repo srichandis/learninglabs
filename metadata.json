@@ -1,0 +1,6 @@
+{
+  "name": "LearningLabs",
+  "description": "AI-driven candidate assessment and talent acquisition platform designed to identify best-fit candidates, drive performance, and improve retention.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
